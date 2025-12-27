@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #7786c6, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat-app {
+    width: 900px;
+    height: 520px;
+    background: #fff;
+    border-radius: 15px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 30%;
+    background: #f4f6fb;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 15px;
+}
+
+.topics {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.topics span {
+    padding: 5px 12px;
+    background: #e0e3ff;
+    border-radius: 20px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.chat-list .chat {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.chat-list .active {
+    background: #e0e3ff;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    background: #c4c4c4;
+    border-radius: 50%;
+    margin-right: 10px;
+    position: relative;
+}
+
+.avatar.online::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: #4caf50;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    border: 2px solid white;
+}
+
+.chat-info h4 {
+    font-size: 14px;
+}
+
+.chat-info p {
+    font-size: 12px;
+    color: gray;
+}
+
+/* Chat Area */
+.chat-area {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 15px;
+    background: #f4f6fb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.status {
+    font-size: 12px;
+    color: green;
+}
+
+.messages {
+    flex: 1;
+    padding: 20px;
+    background: #fafafa;
+}
+
+.message {
+    max-width: 60%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.received {
+    background: #e0e3ff;
+    align-self: flex-start;
+}
+
+.sent {
+    background: #667eea;
+    color: white;
+    align-self: flex-end;
+}
+
+/* Input */
+.input-area {
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    background: #f4f6fb;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.input-area button {
+    padding: 10px 15px;
+    border-radius: 50%;
+    border: none;
+    background: #667eea;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
